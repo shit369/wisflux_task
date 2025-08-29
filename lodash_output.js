@@ -137,7 +137,6 @@ const members = [
 
 
 
-
 // 14. Use reduce function on array and object
 
 // const averageAge = _.reduce(members, (sum, member) => sum + (member.age || 0), 0);
